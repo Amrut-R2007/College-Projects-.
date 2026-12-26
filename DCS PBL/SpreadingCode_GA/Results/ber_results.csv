@@ -1,0 +1,13 @@
+Users,Family,BER,SNR_dB,Channel
+1,GA Evolved,0.0008,7.0,Asynchronous
+1,Gold Codes,0.00052,7.0,Asynchronous
+1,Random Binary,0.00044,7.0,Asynchronous
+2,GA Evolved,0.00112,7.0,Asynchronous
+2,Gold Codes,0.00108,7.0,Asynchronous
+2,Random Binary,0.00344,7.0,Asynchronous
+3,GA Evolved,0.002,7.0,Asynchronous
+3,Gold Codes,0.00084,7.0,Asynchronous
+3,Random Binary,0.01832,7.0,Asynchronous
+4,GA Evolved,0.00408,7.0,Asynchronous
+4,Gold Codes,0.02996,7.0,Asynchronous
+4,Random Binary,0.00628,7.0,Asynchronous

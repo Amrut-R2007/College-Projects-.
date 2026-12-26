@@ -1,0 +1,4 @@
+Code Family,Max Cross-Corr,Max ACF Sidelobe,RMS Cross-Corr,ISL,Welch Bound,Gap to Welch (%)
+Gold Family (degree 5),0.2903,0.2903,0.1665,7570,0.1562,85.9%
+Random Binary (Balanced),0.5484,0.5484,0.1712,9650,0.1562,251.1%
+GA Evolved (Our Proposal),0.3548,0.2903,0.1599,8018,0.1562,127.2%
